@@ -52,6 +52,7 @@ Log lines, since that would leave a modified file after every commit.
 | `write-spec` | Phase 2: write the agreed design to `docs/plans/<feature>.md` |
 | `goldfish-test` | Phase 3: zero-context test of the spec in a fresh session |
 | `mean-review` | Adversarial review of a finished implementation |
+| `fair-review` | Single-pass MR review: Blockers, Nits, Suggestions, Questions; approve when no Blockers |
 | `clear-writing` | Simplified Technical English for docs and procedures |
 
 **Companion skill, not bundled.** Keep `unslop-text` standalone in `~/.claude/skills/unslop-text`,
